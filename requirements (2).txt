@@ -1,0 +1,17 @@
+jupyter
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-text-splitters
+langchain-classic
+python-dotenv
+tiktoken
+pydantic==2.13.3
+faiss-cpu
+fastapi==0.141.1
+uvicorn[standard]==0.46.0
+python-multipart==0.0.20
